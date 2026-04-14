@@ -1,0 +1,17 @@
+# Database credentials
+src/db.properties
+
+# Compiled output
+*.class
+out/
+bin/
+
+# VS Code
+.vscode/
+
+# IntelliJ
+*.iml
+.idea/
+
+# macOS
+.DS_Store
